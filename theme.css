@@ -1,0 +1,7 @@
+[data-theme="mario"] {
+  --bg: url("img/mariobag.png") center/cover no-repeat fixed;
+}
+
+[data-theme="pokemon"] {
+  --bg: url("img/pokemonbg.png") center/cover no-repeat fixed;
+}

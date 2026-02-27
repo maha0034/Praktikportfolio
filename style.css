@@ -1,0 +1,214 @@
+body {
+  background: var(--bg);
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+}
+header {
+  background-color: white;
+  border-radius: 25px;
+  margin-inline: 2%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between; /* menu venstre, select højre */
+  align-items: center;
+  padding: 1rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding-left: 2%;
+  font-size: larger;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+nav li:hover {
+  transform: scale(1.1);
+  color: red;
+}
+.mario-container {
+  width: 100%;
+  height: auto;
+}
+.mariogif {
+  width: 2.5%;
+  height: auto;
+  position: absolute;
+  top: 77%;
+  animation: mariomove 9s linear;
+}
+.pipe {
+  width: 20%;
+  position: absolute;
+  top: 52%;
+  left: 80%;
+}
+@keyframes mariomove {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(1450%);
+  }
+  25% {
+    transform: translateX(1450%);
+  }
+
+  30% {
+    transform: translate(1450%, -335%);
+  }
+  45% {
+    transform: translate(2300%, -335%);
+  }
+  55% {
+    transform: translate(2700%, 0%);
+  }
+  65% {
+    transform: translateX(3200%);
+  }
+  70% {
+    transform: translateX(3200%);
+  }
+  75% {
+    transform: translate(3200%, -435%);
+  }
+  80% {
+    transform: translate(3545%, -435%);
+  }
+  85% {
+    transform: translate(3545%, -435%);
+  }
+  100% {
+    transform: translate(3545%, 0%);
+  }
+}
+[data-theme="pokemon"] .mario-container,
+[data-theme="pokemon"] .mariogif,
+[data-theme="pokemon"] .pipe {
+  display: none;
+}
+
+.ashpika-container {
+  width: 100%;
+  height: auto;
+}
+.ashpika {
+  position: absolute;
+  width: 20%;
+  top: 65%;
+  left: -20%;
+  animation: ashpikamove 10s linear;
+}
+
+@keyframes ashpikamove {
+  0% {
+    transform: translateX(0);
+  }
+  10% {
+    transform: translateX(100%);
+  }
+  50% {
+    transform: translateX(100%);
+  }
+  75% {
+    transform: translateX(350%);
+  }
+  80% {
+    transform: translateX(350%);
+  }
+  90% {
+    transform: translateX(490%);
+  }
+  100% {
+    transform: translateX(490%) scale(0.5);
+  }
+}
+.birdcontainer {
+  width: 100%;
+  height: auto;
+}
+.flyingbird {
+  position: absolute;
+  left: 100%;
+  width: 20%;
+  animation: flyingmove 10s linear;
+}
+@keyframes flyingmove {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-250%);
+  }
+  33% {
+    opacity: 1;
+    transform: translateX(-250%) scale(1);
+  }
+  35% {
+    opacity: 0;
+    transform: translateX(-250%) scale(0);
+  }
+  100% {
+    transform: translateX(-250%);
+    opacity: 0;
+  }
+}
+.ball-container {
+  width: 100%;
+  height: auto;
+}
+.pokeball {
+  position: absolute;
+  width: 3%;
+  height: auto;
+  opacity: 0;
+  animation: ballmove 8s linear;
+  left: 10%;
+  top: 70%;
+}
+@keyframes ballmove {
+  0% {
+    opacity: 0;
+  }
+  13% {
+    opacity: 0;
+  }
+  14% {
+    opacity: 1;
+    transform: translate(0);
+  }
+  18% {
+    transform: translate(0);
+  }
+  40% {
+    transform: translate(1600%, -1000%);
+  }
+  46% {
+    transform: translate(1600%, -1000%);
+  }
+  52% {
+    transform: translate(1600%, 150%);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(1600%, 150%);
+  }
+}
+[data-theme="mario"] .ashpika,
+[data-theme="mario"] .flyingbird,
+[data-theme="mario"] .pokeball {
+  display: none;
+}
+select {
+  background-color: white;
+  border-radius: 10px;
+  margin-right: 3%;
+}
